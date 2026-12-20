@@ -1,21 +1,19 @@
 <!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AlulomCraft — статистика</title>
-<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Golos+Text:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css"></head><body>
-<header><div><h1>AlulomCraft</h1><p id="sub">ламповое выживание с 2015 года</p></div>
+<title>AlulomCraft — статистика</title><link rel="icon" href="assets/favicon.png"><link rel="stylesheet" href="assets/style.css"></head><body>
+<header><div><h1>AlulomCraft</h1><p id="sub">Ванильное выживание с приватами и экономикой, с 2015 года</p></div>
 <nav><input id="q" placeholder="Ник игрока" autocomplete="off"><ul id="sug"></ul><button id="go">Найти</button><button id="cfg">Настройки</button></nav></header>
 <main>
-<section id="hero"><div class="big"><b id="on">–</b><span id="max"></span></div><div><p id="ver"></p>
-<button class="ip" id="ipj"></button><button class="ip" id="ipb"></button><p class="links" id="links"></p></div></section>
-<section><h2>Сейчас в игре</h2><div id="now" class="chips"></div></section>
-<section id="fav" hidden><h2>Избранные</h2><div id="favl" class="chips"></div></section>
-<section><h2>Онлайн</h2><div class="tabs" id="rng"><button data-r="1" class="a">24 часа</button><button data-r="7">7 дней</button><button data-r="30">30 дней</button></div>
+<section class="p dark" id="hero"><div><div class="big"><b id="on">…</b><span id="max"></span></div><div class="xp"><i id="xp"></i></div><p id="ver"></p><p id="dsn"></p></div>
+<div><button class="ip" id="ipj"></button><button class="ip" id="ipb"></button><button class="ip" id="ipe"></button><p class="links" id="links"></p></div></section>
+<section class="p"><h2>Сейчас в игре</h2><div id="now" class="chips"></div></section>
+<section class="p" id="fav" hidden><h2>Избранные</h2><div id="favl" class="chips"></div></section>
+<section class="p"><h2>Онлайн</h2><div class="tabs" id="rng"><button data-r="1" class="a">24 часа</button><button data-r="7">7 дней</button><button data-r="30">30 дней</button></div>
 <svg id="ch" viewBox="0 0 600 160"></svg><p id="rec" class="note"></p></section>
-<section><h2>Когда лучше заходить</h2><div id="heat"></div><p class="note">Средний онлайн по дням недели и часам, ваше время.</p></section>
-<section><h2>Лидеры</h2><div class="tabs" id="lbt"></div><ol id="lb"></ol><p class="note" id="lbn"></p></section>
+<section class="p"><h2>Когда лучше заходить</h2><div id="heat"></div><p class="note">Средний онлайн по дням недели и часам, ваше время.</p></section>
+<section class="p"><h2>Лидеры</h2><div class="tabs" id="lbt"></div><ol id="lb"></ol><p class="note" id="lbn"></p></section>
 </main>
 <dialog id="pd"></dialog><dialog id="sd"><h2>Настройки</h2>
-<label>Тема <select id="th"><option value="lamp">Лампа</option><option value="day">День</option></select></label>
+<label>Фон <select id="th"><option value="dirt">Земля</option><option value="stone">Камень</option></select></label>
 <label>Обновлять, сек <select id="rf"><option>30</option><option>60</option><option>120</option></select></label>
 <div class="row"><button id="ex">Экспорт</button><button id="im">Импорт</button><input type="file" id="fi" accept=".json" hidden></div>
 <button id="cl">Закрыть</button></dialog>

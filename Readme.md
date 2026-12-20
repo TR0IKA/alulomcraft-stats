@@ -1,6 +1,6 @@
 # AlulomCraft Stats
 
-**Version:** 1.0.1 · [Русская версия](<Readme ru.md>)
+**Version:** 1.1.0 · [Русская версия](<Readme ru.md>)
 
 A static statistics website for the Minecraft server AlulomCraft, styled after a cozy lamp-lit survival world. It runs entirely on GitHub (Pages + Actions), with no VPS.
 
@@ -13,6 +13,7 @@ A static statistics website for the Minecraft server AlulomCraft, styled after a
 - Player search with a full-body skin render, first and last seen time, estimated playtime, license check and NameMC link
 - Favorite players, light and dark themes
 - Import and export of settings
+- Minecraft-style pixel interface (Monocraft font, OFL), Discord online counter, all server addresses (Java, Bedrock, Europe)
 
 ## Authors
 Troika, Claude Sonnet 5.5
