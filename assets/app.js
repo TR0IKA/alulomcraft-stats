@@ -20,7 +20,7 @@ function chart(){const t=Date.now()/1e3-rng*864e2,d=H.filter(p=>p[0]>t&&p[1]>=0)
 function heat(){const s=Array.from({length:7},()=>Array(24).fill(0)),n=Array.from({length:7},()=>Array(24).fill(0));
  H.forEach(([t,v])=>{if(v<0)return;const d=new Date(t*1e3),w=(d.getDay()+6)%7,h=d.getHours();s[w][h]+=v;n[w][h]++});
  const a=s.map((r,i)=>r.map((v,j)=>n[i][j]?v/n[i][j]:0)),m=Math.max(...a.flat(),1);
- $('#heat').innerHTML='<span></span>'+[...Array(24).keys()].map(h=>`<span>${h}</span>`).join('')+a.map((r,i)=>`<span>${DAY[i]}</span>`+r.map((v,j)=>`<i style="background:color-mix(in srgb,#55ff55 ${Math.round(6+94*v/m)}%,#373737)" title="${DAY[i]} ${j}:00 — ${Math.round(v)}"></i>`).join('')).join('')}
+ $('#heat').innerHTML='<span></span>'+[...Array(24).keys()].map(h=>`<span>${h%3?'':h}</span>`).join('')+a.map((r,i)=>`<span>${DAY[i]}</span>`+r.map((v,j)=>`<i style="background:color-mix(in srgb,#55ff55 ${Math.round(6+94*v/m)}%,#373737)" title="${DAY[i]} ${j}:00 — ${Math.round(v)}"></i>`).join('')).join('')}
 function lb(){const T={n:['Дольше всех в игре',p=>dur(p.n*C.interval),(a,b)=>b.n-a.n],l:['Недавно заходили',p=>ago(p.l),(a,b)=>b.l-a.l],f:['Новички',p=>ago(p.f),(a,b)=>b.f-a.f]};
  const ks=[...Object.keys(T),...Object.keys(X)];if(!ks.includes(lbk))lbk='n';
  $('#lbt').innerHTML=ks.map(k=>`<button data-k="${k}" class="${k==lbk?'a':''}">${T[k]?T[k][0]:X[k].title}</button>`).join('');

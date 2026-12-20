@@ -1,6 +1,6 @@
 # AlulomCraft Stats
 
-**Version:** 1.1.0 · [Русская версия](<Readme ru.md>)
+**Version:** 1.2.0 · [Русская версия](<Readme ru.md>)
 
 A static statistics website for the Minecraft server AlulomCraft, styled after a cozy lamp-lit survival world. It runs entirely on GitHub (Pages + Actions), with no VPS.
 

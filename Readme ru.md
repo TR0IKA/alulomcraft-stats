@@ -1,6 +1,6 @@
 # AlulomCraft Stats
 
-**Версия:** 1.1.0 · [English version](Readme.md)
+**Версия:** 1.2.0 · [English version](Readme.md)
 
 Статический сайт со статистикой сервера AlulomCraft в Minecraft, оформленный в стиле тёплого лампового выживания. Работает полностью на GitHub (Pages + Actions), без VPS.
 
